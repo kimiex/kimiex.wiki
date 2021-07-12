@@ -110,7 +110,7 @@
 
 | 参数名 | 类型   | 说明                               |
 | ------ | ------ | ---------------------------------- |
-| code   | string | 状态码  <br>0 成功<br>-1 失败     |
+| code   | string | 状态码  <br>0 成功<br>-1 失败      |
 | msg    | string | 错误信息                           |
 | data   | array  | BTC,ETH,LTC...均为系统支持币种名称 |
 
@@ -167,7 +167,7 @@
 
 | 参数名         | 类型   | 说明                                              |
 | -------------- | ------ | ------------------------------------------------- |
-| code           | string | 状态码 <br>0 成功<br>-1 失败                     |
+| code           | string | 状态码 <br>0 成功<br>-1 失败                      |
 | msg            | string | 错误信息                                          |
 | pairId         | int    | 交易对ID                                          |
 | symbol         | string | BBCUSDT,BBQUSDT,BOTETH...均为系统支持的交易对名称 |
@@ -219,20 +219,20 @@
 
 **返回参数说明**
 
-| 参数名      | 类型       | 说明                  |
-| ----------- | ---------- | --------------------- |
+| 参数名      | 类型       | 说明                         |
+| ----------- | ---------- | ---------------------------- |
 | code        | string     | 状态码 <br>0 成功<br>-1 失败 |
-| msg         | string     | 错误信息              |
-| pairId      | int        | 交易对ID              |
-| fromTime    | long       | 起始时间              |
-| toTime      | long       | 截止时间              |
-| open        | bigDecimal | 开盘价                |
-| high        | bigDecimal | 最高价                |
-| low         | bigDecimal | 最低价                |
-| close       | bigDecimal | 收盘价                |
-| volume      | bigDecimal | 成交量                |
-| quoteVolume | bigDecimal | 成交额                |
-| tradeNum    | long       | 成交数                |
+| msg         | string     | 错误信息                     |
+| pairId      | int        | 交易对ID                     |
+| fromTime    | long       | 起始时间                     |
+| toTime      | long       | 截止时间                     |
+| open        | bigDecimal | 开盘价                       |
+| high        | bigDecimal | 最高价                       |
+| low         | bigDecimal | 最低价                       |
+| close       | bigDecimal | 收盘价                       |
+| volume      | bigDecimal | 成交量                       |
+| quoteVolume | bigDecimal | 成交额                       |
+| tradeNum    | long       | 成交数                       |
 
 **备注**
 
@@ -442,7 +442,7 @@
 
 | 参数名 | 类型   | 说明                                             |
 | ------ | ------ | ------------------------------------------------ |
-| code   | string | 状态码 <br>0 成功<br>-1 失败                    |
+| code   | string | 状态码 <br>0 成功<br>-1 失败                     |
 | msg    | string | 错误信息                                         |
 | pairId | int    | 交易对ID                                         |
 | bids   | array  | 买盘[price(成交价), amount(成交量)], 按price降序 |
@@ -504,16 +504,16 @@
 
 **返回参数说明**
 
-| 参数名    | 类型       | 说明                          |
-| --------- | ---------- | ----------------------------- |
+| 参数名    | 类型       | 说明                         |
+| --------- | ---------- | ---------------------------- |
 | code      | string     | 状态码 <br>0 成功<br>-1 失败 |
-| msg       | string     | 错误信息                      |
-| pairId    | int        | 交易对ID                      |
-| execs     | array      | 成交记录                      |
-| price     | bigDecimal | 成交价                        |
-| size      | bigDecimal | 成交数量                      |
-| takerSide | string     | 主动成交方向                  |
-| time      | long       | 成交时间                      |
+| msg       | string     | 错误信息                     |
+| pairId    | int        | 交易对ID                     |
+| execs     | array      | 成交记录                     |
+| price     | bigDecimal | 成交价                       |
+| size      | bigDecimal | 成交数量                     |
+| takerSide | string     | 主动成交方向                 |
+| time      | long       | 成交时间                     |
 
 **备注**
 
@@ -623,7 +623,7 @@
 | --------- | ---- | ------ | --------------------------------------------------------- |
 | nonceStr  | 是   | string | 随机字符串                                                |
 | timestamp | 是   | string | 时间戳                                                    |
-| accessKey | 是   | string | VVBTC网站个人中心 APIKey管理中创建的KeyID                 |
+| accessKey | 是   | string | KIMI网站个人中心 APIKey管理中创建的KeyID                  |
 | sign      | 是   | string | 所有参数使用ApiSecret加密获得的签名（sign本身不参与签名） |
 
 **返回示例**
@@ -692,7 +692,7 @@
 | symbol    | 是   | string | 交易对的名称 例如：BTCUSDT                                |
 | nonceStr  | 是   | string | 随机字符串                                                |
 | timestamp | 是   | string | 时间戳                                                    |
-| accessKey | 是   | string | VVBTC网站个人中心 APIKey管理中创建的KeyID                 |
+| accessKey | 是   | string | KIMI网站个人中心 APIKey管理中创建的KeyID                  |
 | sign      | 是   | string | 所有参数使用ApiSecret加密获得的签名（sign本身不参与签名） |
 
 **返回示例**
@@ -759,7 +759,7 @@
 | symbol    | 是   | string | 交易对的名称 例如：BTCUSDT                                |
 | nonceStr  | 是   | string | 随机字符串                                                |
 | timestamp | 是   | string | 时间戳                                                    |
-| accessKey | 是   | string | VVBTC网站个人中心 APIKey管理中创建的KeyID                 |
+| accessKey | 是   | string | KIMI网站个人中心 APIKey管理中创建的KeyID                  |
 | pageNum   | 是   | int    | 页码                                                      |
 | pageSize  | 是   | int    | 每页显示条数                                              |
 | sign      | 是   | string | 所有参数使用ApiSecret加密获得的签名（sign本身不参与签名） |
@@ -767,40 +767,7 @@
 **返回示例**
 
 ```
-{
-    "code": "0",
-    "msg": "ok",
-    "data": [
-        {
-            "orderId": 116,
-            "userId": 68,
-            "pairId": 1,
-            "actionType": "B",
-            "orderStatus": "F",
-            "orderType": "L",
-            "price": 6550.3292,
-            "size": 0.1,
-            "commission": 0.0002,
-            "filledSize": 0.1,
-            "lastFilledPrice": 6550.29,
-            "createDate": 1530846206000
-        },
-        {
-            "orderId": 118,
-            "userId": 68,
-            "pairId": 1,
-            "actionType": "B",
-            "orderStatus": "DP",
-            "orderType": "M",
-            "price": null,
-            "size": 0.1,
-            "commission": 0.00010534,
-            "filledSize": 0.0526682,
-            "lastFilledPrice": 6549.98,
-            "createDate": 1530846325000
-        }
-    ]
-}
+{    "code": "0",    "msg": "ok",    "data": [        {            "orderId": 116,            "userId": 68,            "pairId": 1,            "actionType": "B",            "orderStatus": "F",            "orderType": "L",            "price": 6550.3292,            "size": 0.1,            "commission": 0.0002,            "filledSize": 0.1,            "lastFilledPrice": 6550.29,            "createDate": 1530846206000        },        {            "orderId": 118,            "userId": 68,            "pairId": 1,            "actionType": "B",            "orderStatus": "DP",            "orderType": "M",            "price": null,            "size": 0.1,            "commission": 0.00010534,            "filledSize": 0.0526682,            "lastFilledPrice": 6549.98,            "createDate": 1530846325000        }    ]}
 ```
 
 **返回参数说明**
@@ -847,7 +814,7 @@
 | size      | 是   | int    | 查询记录大小 默认值 100 取值范围 <=100                       |
 | nonceStr  | 是   | string | 随机字符串                                                   |
 | timestamp | 是   | string | 时间戳                                                       |
-| accessKey | 是   | string | VVBTC网站个人中心 APIKey管理中创建的KeyID                    |
+| accessKey | 是   | string | KIMI网站个人中心 APIKey管理中创建的KeyID                     |
 | sign      | 是   | string | 所有参数使用ApiSecret加密获得的签名（sign本身不参与签名）    |
 
 ```
@@ -923,7 +890,7 @@
 | amount       | 是   | string | 市价买入,买入总额                                         |
 | nonceStr     | 是   | string | 随机字符串                                                |
 | timestamp    | 是   | string | 时间戳                                                    |
-| accessKey    | 是   | string | VVBTC网站个人中心 APIKey管理中创建的KeyID                 |
+| accessKey    | 是   | string | KIMI网站个人中心 APIKey管理中创建的KeyID                  |
 | sign         | 是   | string | 所有参数使用ApiSecret加密获得的签名（sign本身不参与签名） |
 
 **返回示例**
@@ -969,7 +936,7 @@
 | orderId   | 是   | string | 交易ID                                                    |
 | nonceStr  | 是   | string | 随机字符串                                                |
 | timestamp | 是   | string | 时间戳                                                    |
-| accessKey | 是   | string | VVBTC网站个人中心 APIKey管理中创建的KeyID                 |
+| accessKey | 是   | string | KIMI网站个人中心 APIKey管理中创建的KeyID                  |
 | sign      | 是   | string | 所有参数使用ApiSecret加密获得的签名（sign本身不参与签名） |
 
 **返回示例**
@@ -1011,7 +978,7 @@
 | orderId   | 是   | string | 交易ID                                                    |
 | nonceStr  | 是   | string | 随机字符串                                                |
 | timestamp | 是   | string | 时间戳                                                    |
-| accessKey | 是   | string | VVBTC网站个人中心 APIKey管理中创建的KeyID                 |
+| accessKey | 是   | string | KIMI网站个人中心 APIKey管理中创建的KeyID                  |
 | sign      | 是   | string | 所有参数使用ApiSecret加密获得的签名（sign本身不参与签名） |
 
 **返回示例**
